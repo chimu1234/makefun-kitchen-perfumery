@@ -1,0 +1,3 @@
+{"agent_id": "572f995e-b2a4-4e60-b8ff-62931c83fef1", "created_at": 1797321539, "input_tokens": 418071, "message_id": "87bb4d48-2dde-4381-8380-190ce8e5b13f", "model": "muse-spark-1.3", "output_tokens": 1122}
+{"agent_id": "572f995e-b2a4-4e60-b8ff-62931c83fef1", "created_at": 1797321825, "input_tokens": 436677, "message_id": "f527527c-6355-f914-f0f0-1b71549a4a39", "model": "muse-spark-1.3", "output_tokens": 1801}
+{"agent_id": "d07a828e-897c-40e2-9c13-687df59a9ce1", "created_at": 1797322073, "input_tokens": 1401545, "message_id": "f481e0c3-d357-48d3-8bb6-3d7b6772f0c0", "model": "muse-spark-1.3", "output_tokens": 10926}
